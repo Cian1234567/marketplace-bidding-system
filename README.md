@@ -1,6 +1,6 @@
 # Marketplace Bidding System
 
-A Java-based marketplace web application developed as part of the Web Development module at Technological University Dublin.
+A Java-based marketplace web application
 
 The application allows users to create accounts, list items for sale, browse the marketplace and place bids on items.
 
